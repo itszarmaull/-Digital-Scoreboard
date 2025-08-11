@@ -30,15 +30,7 @@
 
 ## 🛠 Teknologi yang Digunakan
 
-- **HTML5**
-
-- **CSS3**
-
-- **Bootstrap 5**
-
-- **JavaScript (Vanilla JS)**
-
-- **Google Fonts** (Orbitron)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ---
 
@@ -92,4 +84,4 @@ Pull Request terbuka untuk ide baru atau perbaikan bug.
 
 Jangan lupa ⭐ repository ini jika kamu merasa bermanfaat!
 
-💖 Dibuat dengan semangat kompetisi & kopi BeanSpot hahahaha☕
+💖 Dibuat dengan semangat kompetisi & kopi ☕
