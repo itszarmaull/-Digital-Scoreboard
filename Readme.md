@@ -40,7 +40,7 @@
 
 ```bash
 
-git clone https://github.com/USERNAME/NAMA-REPO.git
+git clone https://github.com/itszarmaull/-Digital-Scoreboard/
 
 ```
 
@@ -48,7 +48,7 @@ git clone https://github.com/USERNAME/NAMA-REPO.git
 
 ```bash
 
-cd NAMA-REPO
+cd -Digital-Scoreboard
 
 ```
 
